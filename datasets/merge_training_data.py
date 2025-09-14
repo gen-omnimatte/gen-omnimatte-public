@@ -10,7 +10,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument('--input_rootdir', type=str, required=True, help='input root directory')
     parser.add_argument('--output_json', type=str, default='casper.json', help='saved json file')
-    parser.add_argument('--repeat_omnimatte_tripod', type=int, defauilt=256, help='repeat times for omnimatte+tripod')
+    parser.add_argument('--repeat_omnimatte_tripod', type=int, default=256, help='repeat times for omnimatte+tripod')
     parser.add_argument('--repeat_kubric', type=int, default=40, help='repeat times for kubric')
     parser.add_argument('--repeat_object_paste', type=int, default=1, help='repeat times for object paste')
     args = parser.parse_args()
