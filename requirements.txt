@@ -29,6 +29,6 @@ mediapy
 tqdm
 matplotlib
 ml_collections
-absl
+absl-py
 scipy
 kornia
